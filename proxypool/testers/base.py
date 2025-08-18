@@ -17,3 +17,5 @@ class BaseTester(object):
 
     async def parse(self, html, url, proxy, expr='{"code":0'):
         return True if expr in html else False
+
+# Code optimized
