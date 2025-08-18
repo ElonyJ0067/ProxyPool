@@ -5,3 +5,5 @@ class PoolEmptyException(Exception):
         :return:
         """
         return repr('no proxy in proxypool')
+
+# Code optimized
