@@ -19,3 +19,5 @@ class BaseTester(object):
         return True if expr in html else False
 
 # Code optimized
+
+# Code optimized
