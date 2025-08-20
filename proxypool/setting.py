@@ -121,3 +121,5 @@ if ENABLE_LOG_FILE:
                    level='ERROR', rotation=LOG_ROTATION)
 else:
     shutil.rmtree(LOG_DIR, ignore_errors=True)
+
+# Code optimized
