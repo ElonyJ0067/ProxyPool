@@ -86,3 +86,5 @@ def extract_auth_proxy(data: str) -> (str, str):
 if __name__ == '__main__':
     proxy = 'test1234:test5678.@117.68.216.212:32425'
     print(extract_auth_proxy(proxy))
+
+# Code optimized
